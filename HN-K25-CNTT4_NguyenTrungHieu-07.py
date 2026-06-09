@@ -93,7 +93,7 @@ def find_transaction():
         if transaction['id'] == find_id:
             print("Thông tin giao dịch")
             print(f"{transaction['id']} | {transaction['note']} | {transaction['type']} | {transaction['price']} | {transaction['bill']} | {transaction['real_price']} | {transaction['sort']}")
-            found == True
+            found = True
             break
     if found == False:
         print("Không tìm thấy giao dịch trên") 
